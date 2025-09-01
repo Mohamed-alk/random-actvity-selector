@@ -1,0 +1,24 @@
+button {
+  color: #124170;
+  background-color: #67c090;
+  font-family: "Brush Script MT", cursive;
+  font-size: large;
+  padding: 5px;
+  border-radius: 30px;
+}
+body {
+  text-align: center;
+  font-family: "Brush Script MT", cursive;
+  background-color: #37353e;
+}
+h1 {
+  color: #ddf4e7;
+}
+input {
+  font-family: "Brush Script MT", cursive;
+  font-size: large;
+  border-radius: 30px;
+}
+p {
+  font-size: x-large;
+}
